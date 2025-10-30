@@ -4,6 +4,12 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
+    <!-- swiper link -->
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/swiper@11.0.4/swiper-bundle.min.css"
+    />
+
     <!-- font awesome link -->
     <link
       rel="stylesheet"
@@ -15,8 +21,8 @@
   <body>
     <header class="header">
       <div id="menu-btn" class="fas fa-bars"></div>
-      <a href="#" class="logo">Coffee <i class="fa-solid fa-mug-shot"></i></a>
-      <nav class="navbar">
+      <a href="#" class="logo">Coffee <i class="fa-solid fa-mug-hot"></i></a>
+      <nav class="nav-bar">
         <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#menu">Menu</a>
@@ -37,6 +43,8 @@
         <div class="image">
           <img src="./images/home-img-1.png" alt="cofee cup" />
         </div>
+      </div>
+      <div>
         <div class="image-slider">
           <img src="./images/home-img-1.png" alt="" />
           <img src="./images/home-img-2.png" alt="" />
@@ -84,7 +92,7 @@
     <!-- menu section starts here -->
     <section class="menu" id="menu">
       <h1 class="heading">Our menu <span>Popular Menu</span></h1>
-      <div class="box-containter">
+      <div class="box-container">
         <a href="#" class="box">
           <img src="./images/menu-1.png" alt="" />
           <div class="content">
@@ -165,7 +173,7 @@
       <h1 class="heading">Reviews <span>From customers</span></h1>
 
       <div class="swiper review-slider">
-        <div class="swipper-wrapper">
+        <div class="swiper-wrapper">
           <div class="swiper-slide box">
             <i class="fas fa-quote-left"></i>
             <i class="fas fa-quote-right"></i>
@@ -274,7 +282,7 @@
     </div>
     <!-- footer section ends here -->
 
-    <script src="https://unpkg.com/swiper@11.0.4/swiper-bundle-min.js"></script>
+    <script src="https://unpkg.com/swiper@11.0.4/swiper-bundle.min.js"></script>
     <script src="./js/script.js"></script>
   </body>
 </html>
